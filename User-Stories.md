@@ -43,31 +43,28 @@
 ## Wheelhouse
 
 ### Create: Adding Hobbies to the Wheelhouse
-- As a logged in user, I want to be able to create a new hobby or choose an existing hobby from a dropdown.
+- As a logged in user, I want to be able to choose an existing hobby from a dropdown to add to my wheelhouse.
     - When I'm on the `/wheelhouse` page:
-        - I can click "Create New Hobby" to get redirected to the `/hobby/create` page.
-            - So that I can add a new hobby.
         - I can click on the dropdown of existing hobbies.
-            - So that I can add a hobby to any of my wheelhouse categories.
+            - So that I can add a hobby to any of my wheelhouse statuses.
 
 ### Read: Viewing Hobbies in Wheelhouse
-- As a logged in user, I want to be able to view the lists of hobbies in my Wheelhouse with the categories "Want to Learn", "Currently Learning", and "Mastered".
+- As a logged in user, I want to be able to view the lists of hobbies in my Wheelhouse with the statuses "Want to Learn", "Currently Learning", and "Accomplished".
     - When I'm on the `/wheelhouse` page:
-        - I can click the desired category to be redirected to `/wheelhouse/category` page.
-            - So that I can view all the hobbies that I have added to that category.
+        - I can click the desired status to pull up the the list of hobbies under that status.
+            - So that I can view all the hobbies that I have added to that status.
 
 ### Update: Editing Hobbies in Wheelhouse
-- As a logged in user, I want to be able to update the categories of hobbies in my wheelhouse.
-    - When I'm viewing my list of hobbies on the desired `/wheelhouse/category` page:
-        - I can click "Edit" to get redirected to the `/hobbies/edit` page.
-            - So that I can make changes to the specified hobby if it is a hobby I have created.
-            - So that I can change the category the hobby is in.
+- As a logged in user, I want to be able to update the statuses of hobbies in my wheelhouse.
+    - When I'm viewing my list of hobbies on the `/wheelhouse` page:
+        - I can click "Edit".
+            - So that I can change the status the hobby is in.
 
 ### Delete: Deleting Hobbies in Wheelhouse
 - As a logged in user, I want to be able to delete the desired hobby from my wheelhouse.
-    - When I'm viewing my list of hobbies on the desired `/wheelhouse/category` page:
-        - I can click "Delete" to delete the specified hobby off of my Wheelhouse, but not permanently from the database. (?)
-            - So that if I no longer want to learn the hobby, I can easily remove it while other users still have the ability to keep the hobby in their Wheelhouses. (?)
+    - When I'm viewing my list of hobbies on the `/wheelhouse` page:
+        - I can click "Delete" to delete the specified hobby off of my Wheelhouse.
+            - So that if I no longer want to learn the hobby, I can easily remove it from my Wheelhouse.
 
 
 ## Hobbies
