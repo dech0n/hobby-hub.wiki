@@ -1,5 +1,5 @@
 # MVP List
-Hobby Hub, a GoodReads clone, is a website where users can discover their next hobby, engage in light discussion, share their hobby experience,
+Hobby Hub is a website where users can discover their next hobby, engage in light discussion, and share their hobby experiences.
 
 * Hobbies [books]
 * Wheelhouse [bookshelves]
