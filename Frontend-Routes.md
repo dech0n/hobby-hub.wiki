@@ -38,7 +38,7 @@ This page displays the hobbies a user has added to their wheelhouse with links t
 
 ### User Hobby page
 This page displays personalized hobby information based on resources the user has added.
--   `GET /wheelhouse/hobbies/:id`
+-   `GET /:userId/user-hobby/:userHobbyId`
 
 
 <!-- Nav Bar:
