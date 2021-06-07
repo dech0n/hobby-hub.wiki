@@ -1,1 +1,1 @@
-![Hobby Hub Database Schema](https://user-images.githubusercontent.com/79552414/120431292-8828f280-c335-11eb-95b5-3b4679fd99b3.png)
+![Hobby Hub Database Schema](https://user-images.githubusercontent.com/79552414/121043898-48696d00-c772-11eb-97e2-950e844be7ec.png)
